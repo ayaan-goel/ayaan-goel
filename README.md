@@ -72,8 +72,8 @@ I'm a Computer Engineering student at Pandit Deendayal Energy University. I buil
 
 ## Agent contracts
 
-- 💼 **Development Intern (R&D), StayinFront India**: VBScript → C# converter: 216 rules, 99.6% of 25,000+ lines, 350+ tests
-- 🤖 **Generative AI Intern, Prodigy InfoTech**: GPT-2 fine-tuning, pix2pix GAN, neural style transfer
+- 💼 **Software Engineer Intern (R&D), StayinFront India**: VBScript → C# converter: 216 rules, 99.6% of 25,000+ lines, 350+ tests
+- 🤖 **Generative AI Intern, Prodigy InfoTech**: GPT-2 text generation, conditional GAN on CIFAR-10, neural style transfer
 - 📄 **ICEC2NT 2026**: explainable-ML study of 1,110 pediatric admissions (ROC-AUC 0.775)
 - 🥉 **2nd Runner-Up, Startup Weekend 2024** · JEE Advanced 2023 qualifier · IOQM qualifier ×2
 

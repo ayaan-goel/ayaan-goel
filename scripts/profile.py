@@ -147,8 +147,8 @@ def header():
         ("BASE", "PDEU, Gujarat"),
         ("PUBLIC REPOS", "26"),
         ("CGPA", "8.99 / 10"),
-        ("CODEFORCES", "1228"),
-        ("GFG SOLVED", "275+"),
+        ("CODEFORCES", "1285"),
+        ("GFG SOLVED", "300+"),
     ]
     for i, (k, v) in enumerate(stats):
         cx, cy = X + (i % 3) * 196, 172 + (i // 3) * 62
