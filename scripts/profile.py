@@ -145,7 +145,7 @@ def header():
     stats = [
         ("ROLE", "Backend + Full-stack"),
         ("BASE", "PDEU, Gujarat"),
-        ("PUBLIC REPOS", "26"),
+        ("PUBLIC REPOS", "39"),
         ("CGPA", "9.02 / 10"),
         ("CODEFORCES", "1285"),
         ("GFG SOLVED", "300+"),
