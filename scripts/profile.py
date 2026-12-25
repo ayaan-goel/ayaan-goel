@@ -146,7 +146,7 @@ def header():
         ("ROLE", "Backend + Full-stack"),
         ("BASE", "PDEU, Gujarat"),
         ("PUBLIC REPOS", "26"),
-        ("CGPA", "8.99 / 10"),
+        ("CGPA", "9.02 / 10"),
         ("CODEFORCES", "1285"),
         ("GFG SOLVED", "300+"),
     ]
